@@ -1,0 +1,3 @@
+ssh
+apache2
+dns
